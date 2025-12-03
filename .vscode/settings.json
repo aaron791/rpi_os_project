@@ -1,0 +1,17 @@
+{
+  "files.associations": {
+    "limits.h": "c",
+    "irq_handlers.h": "c",
+    "kprintf.h": "c",
+    "cpu_registers.h": "c",
+    "stdint.h": "c",
+    "main.h": "c",
+    "cpu_mode_registers.h": "c",
+    "cpu_state_print.h": "c",
+    "stdio.h": "c",
+    "cpu_user_context.h": "c",
+    "thread.h": "c",
+    "irq_controller.h": "c",
+    "scheduler.h": "c"
+  }
+}
